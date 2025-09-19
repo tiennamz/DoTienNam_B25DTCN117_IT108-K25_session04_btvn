@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36" version="28.2.3">
+  <diagram name="Trang-1" id="Xeo1MjjO5DRidJBiluv4">
+    <mxGraphModel dx="1507" dy="620" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-1" target="SYHE0gCMO4xoeVDkWdlv-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="130" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-1" value="bắt đầu" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-3">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="210" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-3" value="N" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="110" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-5">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="280" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-5" value="giai thừa=1&lt;div&gt;i=1&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="200" width="120" height="50" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-7" target="SYHE0gCMO4xoeVDkWdlv-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="414" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-7" value="kiểm tram tra" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="354" y="280" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-11" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="300" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-12" value="no" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="SYHE0gCMO4xoeVDkWdlv-11">
+          <mxGeometry x="-0.2467" relative="1" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-17" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="SYHE0gCMO4xoeVDkWdlv-9" target="SYHE0gCMO4xoeVDkWdlv-18">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="410" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="487" y="380" />
+              <mxPoint x="487" y="410" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-9" value="i=&amp;lt;1" style="rhombus;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="361" y="370" width="106" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-13" value="giai thừa" style="shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;" vertex="1" parent="1">
+          <mxGeometry x="190" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-15" value="" style="endArrow=classic;html=1;rounded=0;" edge="1" parent="1" target="SYHE0gCMO4xoeVDkWdlv-16">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="250" y="440" as="sourcePoint" />
+            <mxPoint x="410" y="540" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-16" value="kết thúc" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="361" y="504.9999999999999" width="120" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" target="SYHE0gCMO4xoeVDkWdlv-9">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="467" y="450" as="targetPoint" />
+            <mxPoint x="517.0212765957447" y="430" as="sourcePoint" />
+            <Array as="points">
+              <mxPoint x="517" y="450" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="SYHE0gCMO4xoeVDkWdlv-18" value="giai thừa=giai thừa*i&lt;div&gt;i=i+1&lt;/div&gt;" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="500" y="380" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
